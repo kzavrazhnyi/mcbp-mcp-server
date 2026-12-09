@@ -834,8 +834,8 @@ TOOLS: dict[str, ToolSpec] = {
         "конвертації (write_object іде через Plus і без правила дає 501 PLUS_REQUIRED/422 "
         "CONVERSION_NOT_CONFIGURED). Змінюються лише названі в `fields` ключі. `id` — UUID "
         "об'єкта (Ref.Data з search_catalog/get_documents), або \"new\" — СТВОРИТИ новий: лише "
-        "власні довідники й документи MCBP_* (інші типи створюй через write_object). Значення "
-        "шапки: посилання — UUID; СКЛАДЕНЕ посилання (кілька типів, напр. СостояниеЗаказа) — "
+        "власні довідники, документи й завдання MCBP_* (інші типи створюй через write_object). "
+        "Значення шапки: посилання — UUID; СКЛАДЕНЕ посилання (кілька типів, напр. СостояниеЗаказа) — "
         "завжди \"ІмяТипу:UUID\" (типи з describe_metadata); перечислення — ім'я значення; дата — "
         "YYYY-MM-DD[ HH:MM[:SS]]; null/\"\" очищає. Табчастина: масив рядків {колонка: значення} "
         "ЗАМІНЮЄ її ([] очищає), {\"mode\":\"append\",\"rows\":[...]} ДОДАЄ рядки (не "
@@ -856,7 +856,8 @@ TOOLS: dict[str, ToolSpec] = {
              "type": {"type": "string", "description": "Тип об'єкта, напр. ЗаказПокупателя"},
              "id": {"type": "string",
                     "description": "UUID об'єкта (Ref.Data зі списку/get_object) або \"new\" "
-                                   "для створення (лише MCBP_*)"},
+                                   "для створення (лише власні MCBP_*: довідник, "
+                                   "документ, завдання)"},
              "fields": {"type": "object",
                         "description": "{поле: значення, табчастина: [{колонка: значення}]}, напр. "
                                        "{\"СостояниеЗаказа\": \"СостоянияЗаказовПокупателей:<uuid>\"}. "
@@ -870,8 +871,8 @@ TOOLS: dict[str, ToolSpec] = {
             "Plus and WITHOUT a conversion rule (write_object goes through Plus and without a "
             "rule gives 501 PLUS_REQUIRED/422 CONVERSION_NOT_CONFIGURED). Only the keys named in "
             "`fields` change. `id` is the object's UUID (Ref.Data from search_catalog/"
-            "get_documents), or \"new\" to CREATE one: own MCBP_* catalogs and documents only "
-            "(create any other type with write_object). Header values: a reference is a UUID; a "
+            "get_documents), or \"new\" to CREATE one: own MCBP_* catalogs, documents and "
+            "tasks only (create any other type with write_object). Header values: a reference is a UUID; a "
             "COMPOSITE reference (several types, e.g. СостояниеЗаказа) is always "
             "\"TypeName:UUID\" (types from describe_metadata); an enum is its value name; a date "
             "is YYYY-MM-DD[ HH:MM[:SS]]; null/\"\" clears. A tabular section: an array of "

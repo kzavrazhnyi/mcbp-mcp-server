@@ -21,7 +21,7 @@ _UA_DESCRIPTION_SHA256 = {
     "health": "2b472b33a1af9c2bbfbe89bbb2434dd9a85ad05c91208a7e24d856e8edc9f365",
     "write_object": "60bc79ec0a60ae4ffefdf4b15390f238e44df908c3dc2666c892534c8f413d59",
     "save_context": "3a87ceeb0b5daa3077c67d66ee5f3be38bb4241df2ec06c7c70bc00712d970ff",
-    "patch_object": "c6be8543e2364f154289f093a61facf7a497e170784f9f9ec14461fdc3719323",
+    "patch_object": "2b17a711cb75f4cd300e2bc6d6ffbc3a717742f85e642ebda55c6fd382578f41",
     "get_register_records": "1bc3c869dd1d265c0cb3149a297ce1cda1fe3c01d93b1ca9a3b2115760f50b56",
 }
 

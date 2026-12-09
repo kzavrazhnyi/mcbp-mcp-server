@@ -1333,8 +1333,8 @@ class MCBPClient:
     async def patch_object(self, kind: str, type_: str, object_id: str, fields: dict) -> dict:
         """Natively writes the named header attributes and tabular sections of one object — no
         MCBP Plus, no conversion rule (unlike `create_object`). Keys not in `fields` are left
-        untouched. `object_id` is a Ref UUID, or "new" to create an own MCBP_* catalog item or
-        document (201; any other type → FORBIDDEN, use `create_object`).
+        untouched. `object_id` is a Ref UUID, or "new" to create an own MCBP_* catalog item,
+        document or task (201; any other type → FORBIDDEN, use `create_object`).
 
         `fields` is one flat dict. A header value: Ref UUID, "MetadataName:UUID" for a composite
         type, an enum value name, `YYYY-MM-DD[ HH:MM[:SS]]`, None clears. A tabular section:
